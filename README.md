@@ -22,10 +22,20 @@ más una carpeta con las figuras que generan.
 
 ## Cómo ejecutar
 
+### Scripts locales
+
 ```bash
 MPLCONFIGDIR=/tmp/mpl python metodologia_1.py
 MPLCONFIGDIR=/tmp/mpl python metodologia_polar.py
 ```
+
+### Google Colab
+
+El archivo **`PC_SAFT_Colab.ipynb`** reúne ambos sistemas en un solo notebook dividido en
+celdas, con las gráficas mostradas en línea. Para usarlo: súbelo a
+[Google Colab](https://colab.research.google.com) (*Archivo → Subir notebook*) y ejecuta
+*Entorno de ejecución → Ejecutar todo*. No requiere instalar nada ni subir datos
+(`numpy`, `scipy` y `matplotlib` ya vienen en Colab).
 
 Cada script imprime su tabla de desviación %ΔP (Ec. 40) y guarda su figura en `figuras/`.
 
