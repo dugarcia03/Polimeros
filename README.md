@@ -29,6 +29,10 @@ MPLCONFIGDIR=/tmp/mpl python metodologia_polar.py
 
 Cada script imprime su tabla de desviación %ΔP (Ec. 40) y guarda su figura en `figuras/`.
 
+La carpeta `figuras/` se crea automáticamente **junto al script** (no en el directorio
+desde el que se ejecuta), por lo que los scripts funcionan en cualquier PC y desde
+cualquier ubicación sin cambios.
+
 ## Resultados
 
 **Metodología 1 — Benceno + PSBR4.1** (κij = 0.0202, independiente de T):

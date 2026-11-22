@@ -338,6 +338,9 @@ MARKERS = {298.15: "o", 308.15: "s"}
 
 
 def graficar(out="figuras"):
+    # La carpeta de figuras se crea JUNTO AL SCRIPT (no en el directorio de
+    # trabajo actual), usando la ruta del propio archivo. Asi funciona en
+    # cualquier PC y sin importar desde donde se ejecute.
     outdir = os.path.join(os.path.dirname(os.path.abspath(__file__)), out)
     os.makedirs(outdir, exist_ok=True)
     fig, ax = plt.subplots(figsize=(8, 6))
